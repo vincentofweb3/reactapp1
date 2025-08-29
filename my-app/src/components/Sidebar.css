@@ -1,0 +1,51 @@
+.sidebar-div{
+    background-color: rgb(133, 158, 248);
+    height: 100%;
+    width: 250px;
+    /* display: flex; */
+    justify-content: center;
+    padding: 10px;
+    border-radius: 0px;
+    display: block;
+    font-size: 20px;
+    /* padding-left: 20px;  */
+}
+
+.sidebar-content{
+   padding: 20px;
+}
+
+.sidebarlink {
+    padding-top: 15px;
+    align-items: center;
+    gap: 15px;
+    display: flex;
+}
+
+.sidebarlink a {
+    text-decoration: none !important;
+    color: white;
+    font-weight: bold;
+
+}
+
+.sidebarlink svg {
+    fill: white;
+}
+
+.sidebar-button {
+    padding-top: 20px;
+    padding-inline: 10px;
+    padding-block: 2px;
+    background:transparent;
+    border-radius: 12%;
+    color: white;
+    border: 1px solid;
+   position:relative;
+}
+
+.sidebar-div-button{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+}

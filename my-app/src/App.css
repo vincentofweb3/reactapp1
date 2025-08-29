@@ -1,0 +1,12 @@
+.body {
+  height: 100vh;
+}
+
+.content{
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  padding-top: 100px;
+}
+ 
+ 

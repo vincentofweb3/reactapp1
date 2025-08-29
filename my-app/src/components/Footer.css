@@ -1,0 +1,47 @@
+.footer-div{
+    /* box-shadow: 2px 2px 8px rgb(51, 48, 48); */
+    display: flex;
+    /* color: black */
+    justify-content: space-between;
+   padding-inline: 20px;
+   align-items: center;
+   padding-block: 10px;
+   background-color: rgb(116, 138, 209);
+   /* height: fit-content; */
+   border-radius: 0px;
+}
+
+.form{
+    display: block;
+    padding-right: 40px;
+    
+}
+
+.contactInfo{
+    padding-left: 40px;
+    justify-content: center;
+}
+
+.form-button{
+    margin-left: 60px;
+}
+
+.buttonform {
+    padding-top: 20px;
+    padding-inline: 10px;
+    padding-block: 2px;
+    background:transparent;
+    border-radius: 12%;
+    color: white;
+    border: 1px solid;
+   position:relative;
+}
+
+.contactInfo h3, ul {
+    font-weight:600;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    color: white;
+}
+/* .footer-wrapper{
+    margin-top: 10px;
+} */

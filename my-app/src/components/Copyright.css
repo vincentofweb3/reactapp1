@@ -1,0 +1,23 @@
+.copy-wrap{
+    background-color: rgb(133, 158, 248);
+    height: 35px;
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    padding-left: 40px;
+    padding-top: 5px;
+    border-radius: 5px;
+    
+}
+
+.copy-wrap p{
+    color: white;
+}
+
+.copy-content-div{
+    padding: 5px;
+}
+
+.copyright-p{
+    padding-left: 460px;
+}
